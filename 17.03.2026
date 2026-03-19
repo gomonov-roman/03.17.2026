@@ -688,6 +688,26 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 header {
     position: sticky;
     top: 0;
@@ -785,7 +805,41 @@ header {
 
 
 
+/* МАКСИМАЛЬНО УНИВЕРСАЛЬНЫЙ КОД - центрирует всё подряд */
+.movie-card *,
+.film-card *,
+[class*="movie"] *,
+[class*="film"] * {
+    text-align: center;
+}
 
+.movie-card .movie-info,
+.movie-card .film-info,
+.movie-card > div > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.movie-card h3,
+.movie-card p,
+.movie-card span,
+.movie-card div:not(.movie-poster):not(.film-poster) {
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Специально для года и жанра */
+.movie-card [class*="year"],
+.movie-card [class*="genre"],
+.movie-card [class*="meta"] {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    gap: 10px;
+}
 
 
 
@@ -1270,7 +1324,7 @@ header {
   .card-fav-btn {
     position: absolute;
     top: 15px;
-    right: 15px;
+    right: 250px;
     background: rgba(0, 0, 0, 0.7);
     border: 2px solid rgba(255, 215, 0, 0.5);
     color: #ffd700;
@@ -2535,7 +2589,95 @@ header {
         grid-template-columns: 1fr;
     }
   }
+   
                                                                                                                    styles.css
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
